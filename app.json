@@ -6,31 +6,15 @@
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "scheme": "artemis",
-    "icon": "./assets/icon.png",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#071A36"
-    },
     "ios": {
       "supportsTablet": false
     },
     "android": {
       "package": "tech.etelatechnologies.artemis",
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#071A36"
-      },
       "edgeToEdgeEnabled": true
     },
     "plugins": [
-      "expo-secure-store",
-      "expo-image-picker"
-    ],
-    "extra": {
-      "eas": {
-        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
-      }
-    }
+      "expo-secure-store"
+    ]
   }
 }
